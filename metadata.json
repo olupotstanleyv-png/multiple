@@ -1,0 +1,7 @@
+{
+  "name": "multiple ",
+  "description": "A dedicated WhatsApp-style chatbot integrated with Google Sheets for data reasoning and retrieval.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
